@@ -36,30 +36,6 @@ Hi! I'm Mayur Salunke, an aspiring AI & Data Science Engineer.
 
 ---
 
-# 📂 My Projects
-
-## 🟢 Python Beginner Projects
-
-#### No.| Project Description |
-#### 01| Number Guessing Game| A Python game where users guess a randomly generated number.
-#### 02| Leap Year Checker| Checks whether a given year is a leap year.
-#### 03| Simple Calculator| Performs basic mathematical operations.
-#### 04| Rock Paper Scissors| A simple interactive game using Python.
-
-## 🟡 Python Intermediate Projects
-
-Coming Soon...
-
-🔵 Data Science Projects
-
-Coming Soon...
-
-## 🤖 Artificial Intelligence & Machine Learning
-
-Coming Soon...
-
----
-
 ## 🎯 My Learning Goals
 
 - Strengthen Python programming fundamentals.
